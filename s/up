@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Serve the static Koloki website locally. Python 3 is the only prerequisite.
+# Pass a port as the first argument to override the default (for example,
+# `s/up 8010`). Stop the server with Ctrl+C.
+
+set -euo pipefail
+
+cd "$(git rev-parse --show-toplevel)"
+
+if ! command -v python3 >/dev/null 2>&1; then
+  printf 'python3 is required. Install Python 3, then run s/up again.\n' >&2
+  exit 1
+fi
+
+port="${1:-8000}"
+
+if ! [[ "$port" =~ ^[0-9]+$ ]]; then
+  printf 'Port must be a number, received: %s\n' "$port" >&2
+  exit 1
+fi
+
+printf 'Serving Koloki at http://localhost:%s\n' "$port"
+exec python3 -m http.server "$port"

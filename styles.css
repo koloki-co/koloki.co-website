@@ -20,8 +20,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .skip-link:focus { top: 1rem; }
 .site-header, .site-footer, .section-wrap, .page-content, .contact-page { padding-left: max(1.5rem, calc((100vw - 1180px) / 2)); padding-right: max(1.5rem, calc((100vw - 1180px) / 2)); }
 .site-header { align-items: center; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; min-height: 5.3rem; }
-.wordmark { font-family: var(--serif); font-size: 2rem; font-weight: 700; letter-spacing: -0.06em; text-decoration: none; }
-.wordmark span { color: var(--accent); }
+.logo-link { display: inline-flex; }
+.site-logo { display: block; height: auto; width: 142px; }
+.footer-logo .site-logo { width: 118px; }
 .nav-list { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
 .nav-list a { font-size: 0.95rem; text-decoration: none; }
 .nav-list a[aria-current="page"] { border-bottom: 2px solid var(--accent); font-weight: 700; }

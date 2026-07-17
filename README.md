@@ -4,7 +4,7 @@ A dependency-free static site for [koloki.co](https://koloki.co). It is delibera
 
 ## Local preview
 
-Run `python3 -m http.server 8000` from the repository root, then open [http://localhost:8000](http://localhost:8000).
+Run `s/up`, then open [http://localhost:8000](http://localhost:8000). Pass a port to use a different one, for example `s/up 8010`.
 
 ## GitHub Pages
 
