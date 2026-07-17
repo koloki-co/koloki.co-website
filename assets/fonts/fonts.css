@@ -1,8 +1,8 @@
-@font-face { font-family: "Koloki Display"; font-style: normal; font-weight: 400; src: url("koloki-display.woff") format("woff"); }
-@font-face { font-family: "Koloki Heading"; font-style: normal; font-weight: 400; src: url("koloki-heading.woff") format("woff"); }
-@font-face { font-family: "Koloki Body"; font-style: normal; font-weight: 400; src: url("koloki-body.woff") format("woff"); }
-@font-face { font-family: "Koloki Body"; font-style: normal; font-weight: 500; src: url("koloki-body-medium.woff") format("woff"); }
-@font-face { font-family: "Koloki Body"; font-style: normal; font-weight: 700; src: url("koloki-body-bold.woff") format("woff"); }
-@font-face { font-family: "Koloki Label"; font-style: normal; font-weight: 400; src: url("koloki-label.woff") format("woff"); }
-@font-face { font-family: "Koloki Label"; font-style: normal; font-weight: 700; src: url("koloki-label-bold.woff") format("woff"); }
-@font-face { font-family: "Koloki Mono"; font-style: normal; font-weight: 400; src: url("koloki-mono.woff") format("woff"); }
+@font-face { font-family: "Calistoga"; font-style: normal; font-weight: 400; src: url("calistoga.woff") format("woff"); }
+@font-face { font-family: "Calistoga"; font-style: normal; font-weight: 400; src: url("calistoga-heading.woff") format("woff"); }
+@font-face { font-family: "Futura"; font-style: normal; font-weight: 400; src: url("futura.woff") format("woff"); }
+@font-face { font-family: "Futura"; font-style: normal; font-weight: 500; src: url("futura-medium.woff") format("woff"); }
+@font-face { font-family: "Futura"; font-style: normal; font-weight: 700; src: url("futura-bold.woff") format("woff"); }
+@font-face { font-family: "Futura"; font-style: normal; font-weight: 400; src: url("futura-label.woff") format("woff"); }
+@font-face { font-family: "Futura"; font-style: normal; font-weight: 700; src: url("futura-label-bold.woff") format("woff"); }
+@font-face { font-family: "Futura"; font-style: normal; font-weight: 400; src: url("futura-mono.woff") format("woff"); }

@@ -5,10 +5,10 @@
   --turquoise: #42b7b1;
   --yellow: #fdf9b4;
   --white: #ffffff;
-  --display: "Koloki Display", serif;
-  --heading: "Koloki Heading", serif;
-  --body: "Koloki Body", sans-serif;
-  --label: "Koloki Label", sans-serif;
+  --display: "Calistoga", serif;
+  --heading: "Calistoga", serif;
+  --body: "Futura", sans-serif;
+  --label: "Futura", sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -52,20 +52,19 @@ a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 /* Hero section */
 .hero {
   position: relative;
-  width: 100%; height: 1060px;
-  overflow: hidden;
-  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
-  padding-top: 22px;
+  width: 100%; min-height: 600px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 120px 40px 80px;
+  text-align: center;
 }
-.hero-bg {
-  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-  object-fit: cover; z-index: 0;
+.hero-logo {
+  max-width: 500px; width: 100%; height: auto;
+  margin-bottom: 30px;
 }
 .hero-overlay {
   position: relative; z-index: 1;
   display: flex; flex-direction: column; align-items: center;
   text-align: center;
-  padding-top: 22px;
 }
 .hero-wordmark {
   font-family: var(--display);
@@ -81,18 +80,18 @@ a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
   font-weight: 400;
   color: var(--teal);
   line-height: 1.4;
-  margin-top: -20px;
+  margin-top: 10px;
 }
 .hero-credit {
   font-family: var(--label);
   font-size: 13px;
   font-weight: 400;
   color: #000;
-  margin-top: 400px;
+  margin-top: 60px;
 }
 .hero-taglines {
   display: flex; flex-direction: column; align-items: center; gap: 30px;
-  margin-top: 50px;
+  margin-top: 40px;
 }
 .hero-tagline-item {
   font-family: var(--body);
@@ -241,8 +240,8 @@ a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 @media (max-width: 768px) {
   .site-nav { padding: 0 20px; }
   .nav-list a { padding: 14px 12px; font-size: 14px; }
-  .hero { height: auto; min-height: 600px; padding-top: 60px; }
-  .hero-bg { position: relative; height: 300px; }
+  .hero { min-height: 500px; padding: 80px 20px 60px; }
+  .hero-logo { max-width: 300px; }
   .hero-overlay { padding-top: 0; }
   .hero-credit { margin-top: 20px; }
   .hero-taglines { gap: 15px; margin-top: 30px; }
