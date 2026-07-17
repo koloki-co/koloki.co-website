@@ -1,5 +1,6 @@
 .playwright-mcp/
 canva-*.png
 koloki-*.png
-canva-asset.svg
+repro-*.png
 logo-check.png
+_canva-assets/

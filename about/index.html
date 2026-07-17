@@ -3,37 +3,43 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Meet the people behind Koloki.">
-    <title>About | Koloki</title>
-    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <meta name="description" content="About Koloki - Dr Marcus Baw and Nadia Kuftinoff">
+    <title>About Us - Koloki</title>
+    <link rel="icon" href="../assets/media/koloki-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/fonts/fonts.css">
     <link rel="stylesheet" href="../styles.css">
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-      <a class="logo-link" href="/" aria-label="Koloki home"><img class="site-logo" src="../koloki-logo.svg" alt="Koloki"></a>
-      <nav aria-label="Primary navigation">
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-menu">Menu</button>
-        <ul id="primary-menu" class="nav-list">
-          <li><a href="/">Home</a></li>
-          <li><a aria-current="page" href="./">About</a></li>
-          <li><a href="../testimonials/">Testimonials</a></li>
-          <li><a href="../contact/">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-    <main id="main-content" class="page-content">
-      <header class="page-heading"><p class="section-label">Koloki</p><h1>About us</h1><p>Clinically informed, technically capable, and committed to practical change.</p></header>
-      <article class="profile">
-        <div><p class="profile-number">01</p><h2>Dr Marcus Baw</h2></div>
-        <div><p>A clinical informatician, software developer and systems administrator, Marcus brings a highly specialised skill set to open-source platforms and products. Building on clinical experience from intensive care to prison general practice, he combines technical and organisational knowledge to develop patient-empowering, robust and clinically safe real-world technology that professionals can trust.</p><p>Marcus has built, hosted and maintained Discourse forums for clients for up to a decade. His community-engagement work ranges from special interest groups to project teams, alongside product-management experience with organisations including NHS Digital and the Royal College of Paediatrics and Child Health. He works closely with clients to develop products that meet their real needs.</p></div>
-      </article>
-      <article class="profile">
-        <div><p class="profile-number">02</p><h2>Nadia Kuftinoff</h2></div>
-        <div><p>Nadia has worked in innovation adoption throughout her NHS career, learning from experts in a Health Innovation Network before leading user-research and evaluation projects at Surrey and Borders Partnership NHS Foundation Trust. More recently, she has worked in digital delivery and transformation at Buckinghamshire, Oxfordshire and Berkshire West Integrated Care Board.</p><p>During the pandemic, Nadia helped develop the <a href="https://www.england.nhs.uk/nhs-at-home/covid-oximetry-at-home/">Covid Oximetry @ Home</a> platform, led a digitally enabling care homes initiative that spread nationally, and volunteered at a vaccination centre. A member of cohort 2 of the <a href="https://digital-transformation.hee.nhs.uk/digital-academy/programmes/digital-health-leadership-programme">NHS Digital Health Leadership Programme</a>, she later earned an MSc in Digital Health Leadership from Imperial College London. Nadia enjoys understanding people's experiences and making sure her work improves services.</p></div>
-      </article>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="site-nav">
+      <ul class="nav-list">
+        <li><a href="/">Home</a></li>
+        <li><a href="../about/" class="active">About Us</a></li>
+        <li><a href="../testimonials/">Testimonials</a></li>
+        <li><a href="../contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main">
+      <section class="about-section">
+        <h1 class="about-heading">About Us</h1>
+
+        <div class="about-person">
+          <h2 class="about-name">Dr Marcus Baw</h2>
+          <p class="about-bio">A clinical informatician, software developer and systems administrator, Marcus has a highly specialised skill set to bring open source platforms and products to life. Building on a wide range of clinical experience in settings as diverse as Intensive Care and Prison General Practice, Marcus has deep technical and organisational knowledge that he uses in the development of patient-empowering, robust and clinically safe real-world tech that clinical professionals can trust. He has been building, hosting and maintaining Discourse forums for a variety of clients, some for as long as ten years. He has community engagement experience with audiences from special interest groups to project teams and product management experience with organisations including NHS Digital and the Royal College of Paediatrics and Child Health. Marcus transforms how engagement and collaboration take place, working closely with clients to develop products tailored to their needs.</p>
+        </div>
+
+        <div class="about-person">
+          <h2 class="about-name">Nadia Kuftinoff</h2>
+          <p class="about-bio">Nadia has worked in innovation adoption for her entire career in the NHS, learning from experts in a Health Innovation Network before leading on user research and evaluation projects at Surrey and Borders Partnership NHS Foundation Trust. Most recently, she has worked in digital delivery and transformation at Buckinghamshire, Oxfordshire and Berkshire West Integrated Care Board. During the pandemic she was part of the team developing the <a href="https://www.england.nhs.uk/nhs-at-home/covid-oximetry-at-home/">Covid Oximetry @ Home</a> platform, was the lead on a digitally enabling care homes initiative which saw national spread and volunteered at a vaccination centre. She was a member of cohort 2 of the <a href="https://digital-transformation.hee.nhs.uk/digital-academy/programmes/digital-health-leadership-programme">NHS Digital Health Leadership Programme</a> and went on to earn her MSc in Digital Health Leadership from Imperial College London. Nadia enjoys getting to know people, understanding their experiences and ensuring that her work contributes to the development and improvement of services.</p>
+          <p class="about-bio" style="margin-top: 20px;"><a href="mailto:info@koloki.co">Contact Us</a></p>
+        </div>
+      </section>
     </main>
-    <footer class="site-footer"><p><a class="logo-link footer-logo" href="/"><img class="site-logo" src="../koloki-logo.svg" alt="Koloki"></a></p><p>What everyone's talking about.</p><p><a href="mailto:info@koloki.co">info@koloki.co</a></p></footer>
-    <script src="../menu.js"></script>
+
+    <footer class="site-footer">
+      <img class="footer-logo" src="../assets/media/koloki-logo.svg" alt="Koloki">
+      <p class="footer-email"><a href="mailto:info@koloki.co">info@koloki.co</a></p>
+    </footer>
   </body>
 </html>
