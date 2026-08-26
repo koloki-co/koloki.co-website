@@ -216,6 +216,35 @@ a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 }
 .testimonial-text a { color: var(--cyan); text-decoration: underline; }
 
+/* Open Source */
+.oss-section { padding: 120px 40px 80px; max-width: 900px; margin: 0 auto; }
+.oss-heading {
+  font-family: var(--heading);
+  font-size: clamp(40px, 5.55vw, 79.95px);
+  color: var(--teal); text-align: center; margin-bottom: 30px;
+}
+.oss-intro {
+  font-family: var(--body);
+  font-size: clamp(16px, 1.86vw, 26.74px);
+  color: var(--teal); text-align: center; line-height: 1.39;
+  max-width: 700px; margin: 0 auto 60px;
+}
+.oss-project { margin-bottom: 60px; }
+.oss-project-title {
+  font-family: var(--body);
+  font-size: clamp(20px, 2.5vw, 36px);
+  font-weight: 700; color: var(--teal); margin-bottom: 15px;
+}
+.oss-project-title a { color: var(--teal); }
+.oss-project-title a:hover { color: var(--cyan); }
+.oss-project-desc {
+  font-family: var(--body);
+  font-size: clamp(16px, 1.5vw, 21.5px);
+  color: var(--teal); line-height: 1.6; margin-bottom: 15px;
+}
+.oss-project-link { font-family: var(--body); font-size: 16px; color: var(--teal); }
+.oss-project-link a { color: var(--cyan); text-decoration: underline; }
+
 /* Contact */
 .contact-section { padding: 120px 40px 80px; text-align: center; }
 .contact-heading {
